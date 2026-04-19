@@ -57,5 +57,6 @@ In this page, you can sign in to the task manager for extra features, like makin
 # Conclusion
 [That's all from me! If you want to try it out, click me!](https://khoichon.github.io/notMyFirstHTML/misc/taskmanager)
 
-Signed
+Signed,
+
 The Entity
