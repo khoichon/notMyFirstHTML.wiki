@@ -1,3 +1,6 @@
+> [!WARNING]
+> This article was written by an unknown source, please proceed with caution.
+
 ![alt](https://github.com/khoichon/notMyFirstHTML/blob/main/misc/taskmanager/Screenshot%202026-04-19%20211636.png?raw=true)
 > The Task Manager
 
@@ -15,6 +18,7 @@ You might have noticed that theres a private checkbox, which will only work if y
 ### Managing Tasks
 Once your tasks are added, it will appear in the list view below. Clicking on the [View details](https://www.youtube.com/watch?v=dQw4w9WgXcQ) link will redirect you to the view page.
 
+The page will send you notifications for every task that starts or ends as long as you keep the browser tab open. Just turn it off in browser settings if you feel genuinely annoyed. *Why would you?*
 The **delete** button can delete tasks. *kinda obvious now, isn't it?*
 > [!WARNING]
 > If you're not signed in, anyone can edit or delete your tasks. It is recommended to sign in before using the page.
@@ -43,3 +47,15 @@ This calendar shows a calendar-like view of all your tasks, kind of like google 
 > Login page
 
 In this page, you can sign in to the task manager for extra features, like making your tasks private!
+> [!INFO]
+> To sign up, go to [this page](https://hashchat-server.onrender.com) to sign up, check your email to confirm your email, then go back to the task manager to sign in.
+
+## Profile Page
+<img width="1071" height="656" alt="Screenshot 2026-04-19 214310" src="https://github.com/user-attachments/assets/dc499e5c-e27c-48bc-9b83-429b5709c2a2" />
+*no. not yet.*
+
+# Conclusion
+[That's all from me! If you want to try it out, click me!](https://khoichon.github.io/notMyFirstHTML/misc/taskmanager)
+
+Signed
+The Entity
