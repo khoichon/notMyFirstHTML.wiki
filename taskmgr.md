@@ -49,7 +49,7 @@ This calendar shows a calendar-like view of all your tasks, kind of like google 
 > Login page
 
 In this page, you can sign in to the task manager for extra features, like making your tasks private!
-> [!INFO]
+> [!NOTE]
 > To sign up, go to [this page](https://hashchat-server.onrender.com) to sign up, check your email to confirm your email, then go back to the task manager to sign in.
 
 ## Profile Page
