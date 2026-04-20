@@ -13,6 +13,7 @@ A list of pages are over there. It's getting too obvious.
 This is the page that everyone will visit first, as it is the main page where you get to see your (and other)'s tasks.
 ### Adding Tasks
 ![alt](https://github.com/khoichon/notMyFirstHTML/blob/main/misc/taskmanager/Screenshot%202026-04-19%20211813.png?raw=true)
+
 I tried to make this as simple as possible, but if you don't understand, you can input a name, description, start time and end time for your tasks.
 You might have noticed that theres a private checkbox, which will only work if you're logged in, which we'll cover later.
 ### Managing Tasks
@@ -25,6 +26,7 @@ The **delete** button can delete tasks. *kinda obvious now, isn't it?*
 ## Details
 ![alt](https://github.com/khoichon/notMyFirstHTML/blob/main/misc/taskmanager/Screenshot%202026-04-19%20211907.png?raw=true)
 > The details page.
+
 This page can be used for more precise jobs involving only one task, and you can also add your tasks to Google Calendar!
 ![google calendar is the best](https://github.com/khoichon/notMyFirstHTML/blob/main/misc/taskmanager/Screenshot%202026-04-19%20211919.png?raw=true)
 > My task is in google calendar now.
