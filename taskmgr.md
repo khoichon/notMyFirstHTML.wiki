@@ -54,6 +54,7 @@ In this page, you can sign in to the task manager for extra features, like makin
 
 ## Profile Page
 <img width="1071" height="656" alt="Screenshot 2026-04-19 214310" src="https://github.com/user-attachments/assets/dc499e5c-e27c-48bc-9b83-429b5709c2a2" />
+
 *no. not yet.*
 
 # Conclusion
